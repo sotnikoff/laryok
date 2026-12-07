@@ -55,9 +55,9 @@ OPENSPEC_TELEMETRY=0 openspec status --change build-retail-simulator-mvp
 
 - [Правила проекта](../AGENTS.md)
 - [Анализ исходного задания и матрица соответствия](requirements.md)
-- [Предложение MVP](../openspec/changes/build-retail-simulator-mvp/proposal.md)
-- [Архитектура и игровые правила](../openspec/changes/build-retail-simulator-mvp/design.md)
-- [Задачи реализации](../openspec/changes/build-retail-simulator-mvp/tasks.md)
+- [Предложение MVP](../openspec/changes/archive/2026-12-07-build-retail-simulator-mvp/proposal.md)
+- [Архитектура и игровые правила](../openspec/changes/archive/2026-12-07-build-retail-simulator-mvp/design.md)
+- [Задачи реализации](../openspec/changes/archive/2026-12-07-build-retail-simulator-mvp/tasks.md)
 - [План тестирования и ручной приёмки](testing-plan.md)
 
 История этого чата пока остаётся в самом инструменте. Этот файл — протокол настройки, не замена требуемому экспорту сообщений и ответов AI. Подготовка фактической истории к сдаче включена в tasks.md.

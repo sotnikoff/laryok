@@ -124,7 +124,7 @@ npm run build
 - [Узкий экран](docs/verification/mobile.jpg)
 - [Сверка](docs/verification/reconciliation.jpg)
 - [План полной приёмки](docs/testing-plan.md)
-- [OpenSpec tasks](openspec/changes/build-retail-simulator-mvp/tasks.md)
+- [OpenSpec tasks](openspec/changes/archive/2026-12-07-build-retail-simulator-mvp/tasks.md)
 
 [Фактическая история AI](docs/ai-history/conversation.md) содержит доступные сообщения и ответы в порядке диалога. Пропуски и обезличивание указаны в её начале. Git создаётся при сдаче: история прежних коммитов не выдумывается.
 
@@ -135,3 +135,5 @@ npm run build
 - Скриншоты: [ларёк](docs/screenshots/01-kiosk.jpg), [магазин](docs/screenshots/02-shop.jpg), [сеть](docs/screenshots/04-network.jpg), [автозаказы](docs/screenshots/03-automation.jpg), [спрос](docs/screenshots/05-demand.jpg), [лимит сохранения](docs/screenshots/06-save-limit.jpg), [сверка](docs/screenshots/07-reconciliation.jpg), [история](docs/screenshots/08-history.jpg), [узкий экран](docs/screenshots/09-mobile-history.jpg), [ошибка сохранения](docs/screenshots/10-save-error.jpg).
 
 В каталоге delivery подготовлены архив исходников laryok-source.zip и переносимый Git-репозиторий laryok.bundle. Архив не включает node_modules, dist и пользовательские сохранения. Для восстановления репозитория: `git clone laryok.bundle laryok`, затем команды запуска выше. Сайт и удалённый репозиторий не опубликованы по выбору пользователя.
+
+Основные [спецификации](openspec/specs/) синхронизированы; завершённое [изменение](openspec/changes/archive/2026-12-07-build-retail-simulator-mvp/) архивировано 07.12.2026.
