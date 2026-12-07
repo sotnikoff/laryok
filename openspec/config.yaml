@@ -1,0 +1,24 @@
+schema: spec-driven
+
+context: |
+  Language: Russian
+  All artifacts must be written in Russian.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  Project: browser retail simulator, React, TypeScript, Vite, CSS Modules, Vitest.
+  Follow AGENTS.md. Keep domain, application, storage adapters and UI separate.
+  Only localStorage is implemented in MVP. No additional dependencies without approval.
+  Product Design is used for visual direction and screenshot-based UX audit.
+  Installing skills is not approval to implement the application.
+
+operations:
+  apply:
+    guidance:
+      - Перед реализацией необходимо явное согласование пользователя.
+      - Использовать openspec-apply-change и выполнять проверки каждой задачи.
+      - Для визуального направления использовать product-design:index и product-design:ideate; выбор пользователя зафиксировать до сборки интерфейса.
+      - Следовать выбранному стеку и ограничениям зависимостей, даже если дизайн-skill предлагает готовый шаблон.
+      - Работающий интерфейс проверить через product-design:audit по реальным скриншотам и сценариям A01–A05.
+  archive:
+    guidance:
+      - До архивации выполнить openspec-verify-change, Vitest, typecheck, build и ручную приёмку.
+      - Не считать строгую валидацию документов доказательством готовности приложения.
